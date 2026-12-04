@@ -1,0 +1,58 @@
+{
+ "exe": "/home/user/strata/build-q4lite/strata",
+ "args": [
+  "--pack",
+  "/home/user/pack-trunk40",
+  "--native",
+  "/home/user/qwen4-trunk40.gguf",
+  "--native-dense-gguf",
+  "/home/user/qwen4-trunk40.gguf",
+  "--ple-gguf",
+  "/home/user/qwen4/models/qwen4/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00002-of-00002.gguf",
+  "--expert-profile",
+  "/home/user/expert-profile-qwen4.bin",
+  "--expert-cache",
+  "auto",
+  "--prefill",
+  "1024",
+  "--max-context",
+  "262144",
+  "--kv",
+  "int8",
+  "--vram-reserve-mib",
+  "256",
+  "--conversation-cache-mib",
+  "2048",
+  "--kv-grow"
+ ],
+ "model_name": "qwen4-35b-a3b-iq3xxs",
+ "gpu": [
+  0
+ ],
+ "layer_split": "auto",
+ "parallel": 1,
+ "env": {
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+  "STRATA_NO_ARENA_THP": "1"
+ },
+ "tokenizer": "/home/user/pack-trunk40/tokenizer",
+ "lib_dirs": [
+  "/opt/cuda/lib64"
+ ],
+ "log": "/home/user/strata-run/engine.log",
+ "drafting": "dflash2",
+ "dflash2": {
+  "pack": "/home/user/df2-qwen4.pack",
+  "family": "qwen4",
+  "tap": "block-input"
+ },
+ "vision": {
+  "exe": "/home/user/strata/build-vision/bin/strata-vision",
+  "mmproj": "/home/user/qwen4/models/qwen4/mmproj-F16.gguf",
+  "model": "/home/user/qwen4-trunk40.gguf",
+  "gpu": false,
+  "max_tokens": 300,
+  "threads": 12
+ }
+}

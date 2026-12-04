@@ -1,0 +1,4 @@
+{"run": 0, "prompt_tokens": 45, "completion_tokens": 800, "decode_tps": 400.6, "prefill_tps": 142.9, "wall_seconds": 2.322, "draft_accepted": 644, "draft_total": 664, "finish_reason": "length"}
+{"run": 1, "prompt_tokens": 45, "completion_tokens": 800, "decode_tps": 401.5, "prefill_tps": 296.3, "wall_seconds": 2.009, "draft_accepted": 644, "draft_total": 662, "finish_reason": "length"}
+{"run": 2, "prompt_tokens": 45, "completion_tokens": 800, "decode_tps": 401.0, "prefill_tps": 294.1, "wall_seconds": 2.012, "draft_accepted": 644, "draft_total": 664, "finish_reason": "length"}
+{"summary": "peak_decode", "median_tps": 401.0, "max_tps": 401.5, "min_tps": 400.6}
